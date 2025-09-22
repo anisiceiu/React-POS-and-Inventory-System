@@ -5,6 +5,7 @@ Our POS, Inventory & Accounting System is built with a modern full-stack archite
 🔹 Frontend
 React with Redux & React Query
 Bootstrap 5 – clean styling & components
+Chart.JS
 🔹 Backend
 ASP.NET Core (Clean Architecture) – scalable API layer
 Entity Framework Core ORM for data access
